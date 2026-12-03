@@ -45,6 +45,11 @@ h2{font-size:26px;margin-bottom:8px}
 footer{background:#0d0d0d;color:#b9b4ad;padding:40px 20px;font-size:14px}
 footer a{color:#fff}
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr)}.hero-txt{padding:40px 22px}}
+
+.wm{position:relative;overflow:hidden;border-radius:12px}
+.wm::after{content:"PREVIEW · FunLine Industries";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:clamp(13px,2.6vw,22px);letter-spacing:.18em;color:rgba(255,255,255,.55);transform:rotate(-18deg);text-shadow:0 1px 4px rgba(0,0,0,.65);pointer-events:none;white-space:nowrap}
+.preview-badge{position:fixed;bottom:14px;right:14px;background:rgba(13,13,13,.9);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px;border-radius:8px;z-index:50;border:1px solid rgba(255,255,255,.2)}
+.hero-img{border-radius:0}
 </style>
 </head>
 <body>
@@ -66,7 +71,7 @@ footer a{color:#fff}
 </div>
 <a class="btn" href="https://booksy.com/en-us/1083697_ez-come-ez-go-mobile-barbershop_barber-shop_37166_riesel">Book your cut on Booksy</a>
 </div>
-<img class="hero-img" src="hero.jpg" alt="Inside the EZ Come EZ Go mobile barbershop">
+<div class="wm"><img class="hero-img" src="hero.jpg" alt="Inside the EZ Come EZ Go mobile barbershop"></div>
 </div>
 </div>
 
@@ -96,12 +101,12 @@ footer a{color:#fff}
 <h2>Recent work</h2>
 <p class="lede">Real cuts, straight from the chair.</p>
 <div class="gal">
-<img src="cut1.jpg" alt="Fresh fade cut">
-<img src="cut2.jpg" alt="Taper with beard lineup">
-<img src="cut3.jpg" alt="Braided style with color">
-<img src="cut4.jpg" alt="Kid's locs styled cut">
-<img src="cut5.jpg" alt="Low fade cut">
-<img src="cut6.jpg" alt="Skin fade cut">
+<div class="wm"><img src="cut1.jpg" alt="Fresh fade cut"></div>
+<div class="wm"><img src="cut2.jpg" alt="Taper with beard lineup"></div>
+<div class="wm"><img src="cut3.jpg" alt="Braided style with color"></div>
+<div class="wm"><img src="cut4.jpg" alt="Kid's locs styled cut"></div>
+<div class="wm"><img src="cut5.jpg" alt="Low fade cut"></div>
+<div class="wm"><img src="cut6.jpg" alt="Skin fade cut"></div>
 </div>
 </section>
 
@@ -118,5 +123,7 @@ footer a{color:#fff}
 Serving Riesel, Waco &amp; Central Texas &middot; Mobile service &middot; Credit cards accepted &middot; Kid-friendly<br><br>
 <a href="https://booksy.com/en-us/1083697_ez-come-ez-go-mobile-barbershop_barber-shop_37166_riesel">Book an appointment on Booksy</a>
 </footer>
+<div class="preview-badge">Preview · not for reuse · FunLine Industries</div>
+<script>document.addEventListener("contextmenu",function(e){if(e.target.tagName==="IMG")e.preventDefault()});</script>
 </body>
 </html>
